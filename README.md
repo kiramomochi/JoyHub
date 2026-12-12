@@ -6,7 +6,7 @@
 
 ![JoyHub em uso: status, identificar, troca de players, tema, luz e painel da bandeja](capturas/demo.webp)
 
-[Ver o vídeo em 1080p, 60 fps](capturas/joyhub-demo.mp4)
+[Baixar o vídeo em 1080p, 60 fps (5 MB)](https://github.com/kiramomochi/JoyHub/raw/main/capturas/joyhub-demo.mp4)
 
 ## Cada controle no formato dele
 
