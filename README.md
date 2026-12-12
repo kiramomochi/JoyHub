@@ -1,48 +1,44 @@
 # JoyHub
 
-App para Windows que reconhece controles (DualShock 4, DualSense, Pro Controller, Xbox e genéricos) e os entrega aos jogos como controle de Xbox 360, ou como DualShock 4 no caso dos controles Sony.
+**Seus controles, prontos para jogar.** App para Windows que entrega o DualShock 4 e o Pro Controller aos jogos como controle de Xbox 360 (o DualShock 4 também pode aparecer como DualShock 4) e mostra tudo ao vivo.
 
 ## [Baixar o instalador](https://github.com/kiramomochi/JoyHub/releases/latest/download/JoyHub-Setup-1.0.6.exe)
 
-![Todos os controles na tela principal](capturas/01-hub.png)
+![JoyHub em uso: status, identificar, troca de players, tema, luz e painel da bandeja](capturas/demo.webp)
 
-## O que faz
+[Ver o vídeo em 1080p, 60 fps](capturas/joyhub-demo.mp4)
 
-- Mostra cada controle no formato dele, reagindo ao vivo: botões, analógicos, gatilhos, touchpad, giroscópio, vibração e luz.
-- Ícone perto do relógio com bateria, tipo de conexão e troca de ordem dos players.
-- Botão "Identificar controle", com uma vibração curta e forte: dá para clicar várias vezes e chamar o jogador.
-- Na tela principal, cada controle mostra conexão e bateria, com ícones para identificar e desligar (os conectados por Bluetooth).
-- Com dois controles, um botão no meio (ou arrastar um para o lado) inverte os players.
-- DualShock 4 e DualSense: com o cabo ligado, você escolhe se os comandos passam por ele ou pelo Bluetooth. Ligar ou tirar o cabo não troca o controle que o jogo vê.
-- Tema claro ou escuro em um clique.
+## Cada controle no formato dele
 
-## Telas
+Botões, analógicos, gatilhos, touchpad e giroscópio reagem na hora. Com dois controles, o botão do meio (ou arrastar um para o lado) inverte os players.
 
-### Cada controle no formato dele
+![Tela principal com DualShock 4 e Pro Controller](capturas/01-tela-principal.png)
 
-Quatro controles conectados, no tema claro.
+## Status sempre à vista
 
-![Quatro controles no tema claro](capturas/02-hub-claro.png)
+Tradução ligada ou pausada, conexão e bateria. Ao lado, os ícones para identificar o controle (uma vibração curta e forte) e para desligar os que estão por Bluetooth.
 
-### Página do controle
+![Barra de status: traduzindo e pausada](capturas/03-status.png)
 
-Botões, gatilhos e touchpad respondem em tempo real.
+## Tema claro ou escuro
 
-![Página do DualShock 4](capturas/03-dualshock4.png)
+Um clique no topo da janela.
 
-### Ajustes por controle
+![O JoyHub nos temas escuro e claro](capturas/02-temas.png)
 
-Cor e brilho da luz, vibração, zonas mortas e sensibilidade dos gatilhos.
+## Página do controle
 
-![Ajustes do DualShock 4](capturas/04-ajustes-do-controle.png)
+![Página do DualShock 4 com a luz ciano](capturas/04-dualshock4.png)
 
-### Perto do relógio
+## Ajustes por controle
 
-<img src="capturas/05-bandeja.png" alt="Painel da bandeja com os players" width="376">
+Cor e brilho da luz, vibração, zonas mortas e gatilhos. No DualShock 4, com o cabo ligado, você escolhe se os comandos passam por ele ou pelo Bluetooth.
 
-### Ajustes do app
+![Ajustes do DualShock 4: luz, vibração, analógicos e gatilhos](capturas/05-ajustes.png)
 
-![Ajustes do JoyHub](capturas/06-ajustes.png)
+## Ao lado do relógio
+
+![Painel da bandeja nos temas escuro e claro](capturas/06-bandeja.png)
 
 ## Instalar
 
@@ -53,6 +49,8 @@ Requer Windows 10 ou 11 de 64 bits. Rode o instalador. Se faltarem, ele instala 
 - [HidHide](https://github.com/nefarius/HidHide), que esconde o controle original (pede reiniciar o PC)
 
 O instalador não tem assinatura digital, então o Windows pode mostrar o aviso do SmartScreen. Para continuar, clique em **Mais informações** e em **Executar assim mesmo**.
+
+Também reconhece DualSense, controles de Xbox e genéricos.
 
 ## Componentes de terceiros
 
