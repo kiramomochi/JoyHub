@@ -4,7 +4,7 @@ App para Windows que reconhece controles (DualShock 4, DualSense, Pro Controller
 
 ## [Baixar o instalador](https://github.com/kiramomochi/JoyHub/releases/latest/download/JoyHub-Setup-1.0.0.exe)
 
-![Hub do JoyHub](capturas/hub.png)
+![Todos os controles na tela principal](capturas/01-hub.png)
 
 ## O que faz
 
@@ -12,7 +12,33 @@ App para Windows que reconhece controles (DualShock 4, DualSense, Pro Controller
 - Ícone perto do relógio com bateria, tipo de conexão e troca de ordem dos players.
 - Botão "Identificar controle", que faz o controle vibrar.
 
-![Painel da bandeja](capturas/painel-bandeja.png)
+## Telas
+
+### Cada controle no formato dele
+
+Quatro controles conectados, no tema claro.
+
+![Quatro controles no tema claro](capturas/02-hub-claro.png)
+
+### Página do controle
+
+Botões, gatilhos e touchpad respondem em tempo real.
+
+![Página do DualShock 4](capturas/03-dualshock4.png)
+
+### Ajustes por controle
+
+Cor e brilho da luz, vibração, zonas mortas e sensibilidade dos gatilhos.
+
+![Ajustes do DualShock 4](capturas/04-ajustes-do-controle.png)
+
+### Perto do relógio
+
+<img src="capturas/05-bandeja.png" alt="Painel da bandeja com os players" width="376">
+
+### Ajustes do app
+
+![Ajustes do JoyHub](capturas/06-ajustes.png)
 
 ## Instalar
 
