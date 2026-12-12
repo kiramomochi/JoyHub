@@ -2,7 +2,7 @@
 
 App para Windows que reconhece controles (DualShock 4, DualSense, Pro Controller, Xbox e genéricos) e os entrega aos jogos como controle de Xbox 360, ou como DualShock 4 no caso dos controles Sony.
 
-## [Baixar o instalador](https://github.com/kiramomochi/JoyHub/releases/latest/download/JoyHub-Setup-1.0.5.exe)
+## [Baixar o instalador](https://github.com/kiramomochi/JoyHub/releases/latest/download/JoyHub-Setup-1.0.6.exe)
 
 ![Todos os controles na tela principal](capturas/01-hub.png)
 
@@ -12,6 +12,7 @@ App para Windows que reconhece controles (DualShock 4, DualSense, Pro Controller
 - Ícone perto do relógio com bateria, tipo de conexão e troca de ordem dos players.
 - Botão "Identificar controle", com uma vibração curta e forte: dá para clicar várias vezes e chamar o jogador.
 - Na tela principal, cada controle mostra conexão e bateria, com ícones para identificar e desligar (os conectados por Bluetooth).
+- Com dois controles, um botão no meio (ou arrastar um para o lado) inverte os players.
 - DualShock 4 e DualSense: com o cabo ligado, você escolhe se os comandos passam por ele ou pelo Bluetooth. Ligar ou tirar o cabo não troca o controle que o jogo vê.
 - Tema claro ou escuro em um clique.
 
