@@ -1,6 +1,11 @@
 # JoyHub
 
-**Seus controles, prontos para jogar.** App para Windows que entrega o DualShock 4 e o Pro Controller aos jogos como controle de Xbox 360 (o DualShock 4 também pode aparecer como DualShock 4) e mostra tudo ao vivo.
+**Seus controles, prontos para jogar.** App para Windows que traduz seus controles como controles de Xbox 360 (funciona como controle nativo) e configura ordem de players e configurações individuais de cada modelo de controle.
+
+**Configure cada controle como quiser:**
+Se o controle reconhecer nativamente seu controle ex **Dualshock 4** mas não o segundo **Controle genérico** ele mantem o DS4 e traduz apenas o controle genérico.
+
+Você também pode escolher como cada controle se conecta ex: Um controle via bluetooth e outro via cabo, tudo funciona em conjunto.
 
 ## [Baixar o instalador](https://github.com/kiramomochi/JoyHub/releases/latest/download/JoyHub-Setup-1.0.6.exe)
 
